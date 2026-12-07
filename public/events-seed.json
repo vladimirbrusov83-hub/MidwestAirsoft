@@ -58,6 +58,19 @@
       "fieldId": "twincities"
     },
     {
+      "date": "2027-01-01",
+      "name": "11th Annual New Year's Day Event",
+      "type": "big",
+      "price": "$30",
+      "url": "https://therockairsoft.com/",
+      "venue": "The Rock Airsoft · Bolivar, MO",
+      "state": "MO",
+      "badge": "Big Game",
+      "fieldId": "therockairsoft",
+      "fieldName": "The Rock Airsoft",
+      "location": "Bolivar, MO"
+    },
+    {
       "date": "2027-03-12",
       "name": "Stalker: 2 Nights in Limansk (3-day, Mar 12–14, hybrid)",
       "type": "milsim",
