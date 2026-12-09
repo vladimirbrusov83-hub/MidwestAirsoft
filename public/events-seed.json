@@ -97,6 +97,18 @@
       "location": "Mauston, WI"
     },
     {
+      "date": "2027-04-17",
+      "name": "Operation Leviathan: 2-Day MilSim + Night Game (Apr 17–18)",
+      "type": "milsim",
+      "price": "$110 early bird ($120 from Jan 1)",
+      "url": "https://www.eventbrite.com/e/operation-leviathan-tickets-2003950184948",
+      "venue": "Paintball Planet & Airsoft · French Lick, IN · Hosted by Kraken Tactical Airsoft",
+      "state": "IN",
+      "badge": "MilSim",
+      "fieldName": "Paintball Planet & Airsoft",
+      "location": "French Lick, IN"
+    },
+    {
       "date": "2027-04-24",
       "name": "MSW Prep Public Ruck (off-site, not a game)",
       "type": "open",
