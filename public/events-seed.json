@@ -1,22 +1,8 @@
 {
-  "lastUpdated": "2026-11-26T15:04:49.600Z",
-  "nextUpdate": "2026-12-03T15:04:49.600Z",
+  "lastUpdated": "2026-12-10T15:04:37.034Z",
+  "nextUpdate": "2026-12-17T15:04:37.034Z",
   "note": "Base events manually curated. Auto-update merges new Groq-extracted events weekly.",
   "events": [
-    {
-      "date": "2026-12-05",
-      "name": "Operation Battery Surge",
-      "type": "milsim",
-      "price": "TBD",
-      "url": "https://www.massairsoft.com/event-list",
-      "venue": "MASS · Lawson, MO",
-      "state": "MO",
-      "badge": "MilSim",
-      "fieldId": "massairsoft",
-      "fieldName": "MASS",
-      "location": "Lawson, MO",
-      "beginner": true
-    },
     {
       "date": "2026-12-12",
       "name": "Operation: Southern Watch (Tier 1 MilSim, 2-day)",
