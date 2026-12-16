@@ -336,6 +336,21 @@
     "url": "https://www.htkairsoft.com/"
   },
   {
+    "id": "paintballplanet",
+    "name": "Paintball Planet & Airsoft",
+    "state": "IN",
+    "location": "French Lick, IN",
+    "lat": 38.515,
+    "lng": -86.642,
+    "tags": [
+      "Outdoor",
+      "MilSim"
+    ],
+    "description": "70+ acre woods and tactical field. Open play Sat–Sun 10–5 (winter by group reservation). $20 field pass; free for military, police, first responders. Home of Operation Leviathan.",
+    "url": "https://sleepingbearretreat.com/airsoft",
+    "rentals": true
+  },
+  {
     "id": "sektor7",
     "name": "Sektor7 Airsoft",
     "state": "OH",
