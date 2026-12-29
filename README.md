@@ -10,7 +10,7 @@ Live: **[midwestairsoft.space](https://www.midwestairsoft.space)**
 
 One place to find airsoft fields and upcoming events in the Midwest. MilSim ops, big games, open play days — updated every week.
 
-35 fields tracked across 7 states. The site checks each field's page for changes, pulls out event info, and updates the listings.
+47 fields listed across 7 states. A script checks 33 of their websites for changes and pulls out event info, which is reviewed before the listings are updated.
 
 ---
 
@@ -22,7 +22,7 @@ The update process is semi-automated and runs weekly in three steps:
 ```bash
 node scripts/fetch-changes.mjs
 ```
-Checks all 35 field pages, finds which ones changed since last week, pulls out the relevant event text. Saves results to `changes-report.json`.
+Checks 33 field websites (the rest, such as Facebook-only fields, are skipped), finds which ones changed since last week, pulls out the relevant event text. Saves results to `changes-report.json`.
 
 **Step 2 — Update the event listings**
 
@@ -64,7 +64,7 @@ midwest-airsoft/
 │   └── events-seed.json   ← all event data, edit this to update listings
 ├── scripts/
 │   └── fetch-changes.mjs  ← weekly change detector
-├── fields.json            ← list of all 35 tracked fields
+├── fields.json            ← list of all 47 fields
 ├── field-hashes.json      ← tracks what each field page looked like last check
 └── vercel.json
 ```
