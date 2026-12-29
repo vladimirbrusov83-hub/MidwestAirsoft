@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   detect-changes:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # pinned: Playwright 1.55 does not support 26.04
 
     steps:
       - name: Checkout repo
