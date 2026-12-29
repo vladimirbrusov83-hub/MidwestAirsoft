@@ -72,16 +72,16 @@
     },
     {
       "date": "2027-03-12",
-      "name": "Stalker: 2 Nights in Limansk (3-day, Mar 12–14, hybrid)",
+      "name": "2 Nights in Limansk: STALKER LARP, Airsoft + Blank-Fire (Mar 12–14)",
       "type": "milsim",
-      "price": "TBD",
-      "url": "https://www.actionsportswisconsin.com/",
-      "venue": "Action Sports Wisconsin · Off-site: Indiana State Sanitorium",
-      "state": "WI",
+      "price": "$200 ($175 Monolith, $50 mutant role)",
+      "url": "https://www.chernobylmilsim.com/event-details-1/2-nights-in-limansk",
+      "venue": "Indiana State Sanatorium · Rockville, IN · Hosted by Chernobyl MilSim & Action Sports · STALKER faction kit required",
+      "state": "IN",
       "badge": "MilSim",
       "fieldId": "actionsportswi",
-      "fieldName": "Action Sports Wisconsin",
-      "location": "Mauston, WI"
+      "fieldName": "Indiana State Sanatorium",
+      "location": "Rockville, IN"
     },
     {
       "date": "2027-04-17",

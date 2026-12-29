@@ -1,155 +1,6 @@
 {
-  "lastUpdated": "2026-10-28T16:30:58.255Z",
+  "lastUpdated": "2026-12-29T04:17:56.122Z",
   "events": [
-    {
-      "org": "msw",
-      "name": "The Volga Bridge",
-      "start": "2026-10-30",
-      "end": "2026-11-01",
-      "city": "Erhardt",
-      "state": "SC",
-      "url": "https://milsimwest.ticketspice.com/the-volga-bridge",
-      "image": "https://images.squarespace-cdn.com/content/v1/50e53176e4b0837383d71516/a3d2db85-60b5-403b-9f5a-dedb4e6448c5/725205475_18589063486021982_6171402856034122630_n+%281%29.jpg",
-      "lat": 33.0957,
-      "lng": -81.0151
-    },
-    {
-      "url": "https://www.instagram.com/airsoftmilsimevents/",
-      "org": "other",
-      "producer": "Tactical League",
-      "name": "Conquest: Los Angeles",
-      "start": "2026-11-01",
-      "end": "2026-11-01",
-      "venue": "SC Village",
-      "city": "Chino",
-      "state": "CA",
-      "lat": 34.0134,
-      "lng": -117.6901
-    },
-    {
-      "url": "https://www.instagram.com/airsoftmilsimevents/",
-      "org": "other",
-      "producer": "Third Coast Airsoft",
-      "name": "Op Crossbones",
-      "start": "2026-11-06",
-      "end": "2026-11-08",
-      "venue": "Diamond State Airsoft Park",
-      "city": "Malvern",
-      "state": "AR",
-      "lat": 34.3626,
-      "lng": -92.8093
-    },
-    {
-      "org": "ams",
-      "name": "(AMSL) Central Front 6",
-      "start": "2026-11-07",
-      "end": "2026-11-08",
-      "city": "Alton",
-      "state": "IL",
-      "url": "https://americanmilsim.com/events/amsl-central-front-6/",
-      "image": "https://americanmilsim.com/wp-content/uploads/2026/08/CF6-event-featured-image.jpg",
-      "lat": 38.8909,
-      "lng": -90.1843
-    },
-    {
-      "org": "msw",
-      "name": "The Derbent Corridor",
-      "start": "2026-11-13",
-      "end": "2026-11-15",
-      "city": "Yellow Springs",
-      "state": "OH",
-      "url": "https://milsimwest.ticketspice.com/the-derbent-corridor",
-      "image": "https://images.squarespace-cdn.com/content/v1/50e53176e4b0837383d71516/b343ae72-b49a-41bd-a19b-8a6aa46d393b/IMG_8667.WEBP",
-      "lat": 39.8045,
-      "lng": -83.8925
-    },
-    {
-      "url": "https://www.instagram.com/airsoftmilsimevents/",
-      "org": "other",
-      "producer": "ACS Airsoft",
-      "name": "Project Blackwater",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "city": "Paducah",
-      "state": "KY",
-      "lat": 37.0834,
-      "lng": -88.6
-    },
-    {
-      "org": "msw",
-      "name": "The Amaty Assault",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "city": "Pala",
-      "state": "CA",
-      "url": "https://milsimwest.ticketspice.com/the-almaty-assault",
-      "image": "https://images.squarespace-cdn.com/content/v1/50e53176e4b0837383d71516/d454c50b-67d1-436b-9eec-f7eaf088991a/wf08v3t.jpeg",
-      "lat": 33.3653,
-      "lng": -117.0767
-    },
-    {
-      "url": "https://www.instagram.com/airsoftmilsimevents/",
-      "org": "other",
-      "producer": "MSATO",
-      "name": "Raid on the Gulag XXVI",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "city": "Warwick",
-      "state": "NY",
-      "lat": 41.2565,
-      "lng": -74.3599
-    },
-    {
-      "org": "ams",
-      "name": "Reindeer Games XXIV",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "city": "Dilley",
-      "state": "TX",
-      "url": "https://americanmilsim.com/events/reindeer-games-24/",
-      "image": "https://americanmilsim.com/wp-content/uploads/2026/10/rdg-24-featured-image-revised.jpg",
-      "lat": 28.6696,
-      "lng": -99.1672
-    },
-    {
-      "url": "https://www.instagram.com/airsoftmilsimevents/",
-      "org": "other",
-      "producer": "Tactical League",
-      "name": "Killhouse",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "venue": "LSRC",
-      "city": "Costa Mesa",
-      "state": "CA",
-      "lat": 33.6633,
-      "lng": -117.9033
-    },
-    {
-      "url": "https://www.instagram.com/airsoftmilsimevents/",
-      "org": "other",
-      "producer": "MIR Tactical",
-      "name": "Operation Southern Watch",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "venue": "venue unconfirmed",
-      "city": "South Florida",
-      "state": "FL",
-      "lat": 26.1,
-      "lng": -80.4
-    },
-    {
-      "url": "https://www.instagram.com/airsoftmilsimevents/",
-      "org": "other",
-      "producer": "Operation Lion Claws",
-      "name": "Horn of Africa – Arabian Night 2",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "venue": "Blue Cloud Movie Ranch",
-      "city": "Santa Clarita",
-      "state": "CA",
-      "lat": 34.4128,
-      "lng": -118.5538
-    },
     {
       "org": "msw",
       "name": "Zaporizhia Rising",
@@ -183,9 +34,21 @@
       "city": "Mount Vernon",
       "state": "AL",
       "url": "https://americanmilsim.com/events/blacklist/",
-      "image": "https://americanmilsim.com/wp-content/uploads/2024/12/ams-coming-soon-25.gif",
+      "image": "https://americanmilsim.com/wp-content/uploads/2026/10/blacklist-featured-image-1200x803.jpg",
       "lat": 31.0852,
       "lng": -88.0133
+    },
+    {
+      "org": "msw",
+      "name": "The Belgorod Breakthrough",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "city": "Clovis",
+      "state": "CA",
+      "url": "https://milsimwest.ticketspice.com/the-belgorod-breakthrough",
+      "image": "https://images.squarespace-cdn.com/content/v1/50e53176e4b0837383d71516/566da911-bbcb-42d8-9eb2-4450443f8b07/Cover.jpeg",
+      "lat": 36.8252,
+      "lng": -119.7029
     },
     {
       "org": "realsim",
@@ -201,26 +64,27 @@
       "lng": -91.0157
     },
     {
-      "url": "https://americanmilsim.com/events/",
-      "org": "ams",
-      "name": "Mohave",
-      "start": "2027-03-13",
+      "url": "https://www.chernobylmilsim.com/event-details-1/2-nights-in-limansk",
+      "org": "other",
+      "producer": "Chernobyl MilSim",
+      "name": "2 Nights in Limansk (STALKER LARP)",
+      "start": "2027-03-12",
       "end": "2027-03-14",
-      "venue": "San Bernardino County",
-      "city": "Fort Irwin",
-      "state": "CA",
-      "lat": 35.2627,
-      "lng": -116.6847
+      "venue": "Indiana State Sanatorium",
+      "city": "Rockville",
+      "state": "IN",
+      "lat": 39.7625,
+      "lng": -87.2292
     },
     {
-      "url": "https://americanmilsim.com/events/",
       "org": "ams",
-      "name": "Southern Front 9",
-      "start": "2027-04-03",
-      "end": "2027-04-04",
-      "venue": "D-14",
+      "name": "(AMSL) Southern Front 9",
+      "start": "2027-03-13",
+      "end": "2027-03-14",
       "city": "Sanger",
       "state": "TX",
+      "url": "https://americanmilsim.com/events/amsl-southern-front-9/",
+      "image": "https://americanmilsim.com/wp-content/uploads/2026/12/sf9-poster-featured.jpg",
       "lat": 33.3632,
       "lng": -97.1739
     },
@@ -235,6 +99,18 @@
       "state": "KY",
       "lat": 37.0834,
       "lng": -88.6
+    },
+    {
+      "org": "ams",
+      "name": "AMS X-2",
+      "start": "2027-04-24",
+      "end": "2027-04-25",
+      "city": "Dilley",
+      "state": "TX",
+      "url": "https://americanmilsim.com/events/ams-x-2/",
+      "image": "https://americanmilsim.com/wp-content/uploads/2024/12/ams-coming-soon-25.gif",
+      "lat": 28.6696,
+      "lng": -99.1672
     },
     {
       "url": "https://americanmilsim.com/events/",
@@ -377,6 +253,14 @@
     "Lilly, PA": {
       "lat": 40.4259,
       "lng": -78.62
+    },
+    "Clovis, CA": {
+      "lat": 36.8252,
+      "lng": -119.7029
+    },
+    "Rockville, IN": {
+      "lat": 39.7625,
+      "lng": -87.2292
     }
   }
 }
